@@ -383,7 +383,7 @@ class ConfigUnitTest extends TestCase {
 	 * @param EntityRepository|null $repo
 	 * @return MockObject|EntityManager
 	 */
-	protected function createEntityManagerMock(EntityRepository $repo = null) {
+	protected function createEntityManagerMock(?EntityRepository $repo = null) {
 		$em = $this->getMockBuilder(EntityManager::class)
 			->disableOriginalConstructor()
 			->getMock()
